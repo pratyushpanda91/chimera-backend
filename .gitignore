@@ -1,0 +1,21 @@
+# Ignore a specific file
+secret_config.json
+
+# Ignore all files with a specific extension
+*.log
+*.tmp
+
+# Ignore an entire directory (must end with a slash)
+node_modules/
+build/
+dist/
+
+# Ignore a file in any directory named 'temp'
+**/temp/
+
+# Exception: Ignore all .log files EXCEPT important.log
+*.log
+!important.log
+
+
+.env
